@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Josué Burela - Portafolio</title>
+    
+    <link href="./src/output.css" rel="stylesheet">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <script>
+        if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+            document.documentElement.classList.add('dark');
+        } else {
+            document.documentElement.classList.remove('dark');
+        }
+    </script>
+</head>
+<body class="bg-sky-50 text-stone-900 dark:bg-stone-950 dark:text-stone-100 font-['Roboto'] transition-colors duration-500 overflow-x-hidden">
+
+    <header class="bg-white/80 dark:bg-stone-900/80 backdrop-blur-md sticky top-0 z-50 shadow-sm border-b border-transparent dark:border-stone-800 transition-colors duration-500">
+        <nav class="flex justify-between items-center py-5 px-5 md:px-10">
+            <a href="#" class="font-black text-2xl tracking-widest text-sky-600">BURELA</a>
+            <div class="flex items-center gap-4">
+                <ul class="hidden md:flex space-x-8 font-medium mr-4">
+                    <li><a href="#" class="hover:text-sky-600 transition-colors">Quién soy</a></li>
+                    <li><a href="#proyectos" class="hover:text-sky-600 transition-colors">Experiencia y Proyectos</a></li>
+                    <li><a href="#contacto" class="hover:text-sky-600 transition-colors">Contacto</a></li>
+                </ul>
+                <button id="btn-dark" class="text-xl transition-colors cursor-pointer p-2 rounded-full hover:bg-sky-100 dark:hover:bg-stone-800 flex items-center justify-center w-10 h-10" title="Cambiar modo">
+                    <i id="icono-dark" class="bi bi-sun-fill text-yellow-400 transition-colors"></i>
+                </button>
+                <button id="btn-menu" class="text-2xl md:hidden hover:text-sky-600 transition-colors cursor-pointer">
+                    <i id="icono-menu" class="bi bi-list"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <div id="menu-movil" class="hidden flex-col items-center bg-white dark:bg-stone-900 py-4 shadow-md md:hidden sticky top-[72px] z-40 border-b border-transparent dark:border-stone-800 transition-colors duration-500">
+        <ul class="flex flex-col space-y-4 font-medium text-center w-full">
+            <li><a href="#" class="block hover:text-sky-600 hover:bg-sky-50 dark:hover:bg-stone-800 py-2 transition-colors">Quién soy</a></li>
+            <li><a href="#proyectos" class="block hover:text-sky-600 hover:bg-sky-50 dark:hover:bg-stone-800 py-2 transition-colors">Experiencia y Proyectos</a></li>
+            <li><a href="#contacto" class="block hover:text-sky-600 hover:bg-sky-50 dark:hover:bg-stone-800 py-2 transition-colors">Contacto</a></li>
+        </ul>
+    </div>
+
+    <section class="max-w-6xl mx-auto px-5 py-20 flex flex-col-reverse md:flex-row items-center justify-between gap-10">
+        <div class="w-full md:w-1/2 flex flex-col gap-6 text-center md:text-left" data-aos="fade-right" data-aos-duration="1000">
+            <h1 class="text-5xl md:text-6xl font-black tracking-tight text-stone-900 dark:text-white leading-tight">
+                Hola, soy <span class="text-sky-600">Josué</span> Burela 👋
+            </h1>
+            <p class="text-lg md:text-xl text-stone-600 dark:text-stone-400 leading-relaxed max-w-2xl">
+                Estudiante de Ingeniería en Sistemas especializado en Data Science. Desarrollador web, creador de contenido y apasionado por la tecnología y la Inteligencia Artificial.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row items-center gap-4 mt-4 justify-center md:justify-start">
+                <a href="#contacto" class="px-8 py-3.5 bg-sky-600 text-white font-bold rounded-lg hover:bg-sky-700 transition-all shadow-lg shadow-sky-600/30 w-full sm:w-auto text-center hover:scale-105">
+                    Contáctame
+                </a>
+                
+                <a href="./src/CV_Josue_Burela.pdf" download class="px-8 py-3.5 bg-white dark:bg-stone-900 text-sky-600 dark:text-sky-400 border-2 border-sky-600 dark:border-sky-400 font-bold rounded-lg hover:bg-sky-50 dark:hover:bg-stone-800 transition-all w-full sm:w-auto text-center hover:scale-105 flex items-center justify-center gap-2">
+                    Descargar CV <i class="bi bi-file-earmark-pdf"></i>
+                </a>
+            </div>
+
+            <div class="flex gap-6 mt-2 text-2xl text-stone-500 dark:text-stone-400 justify-center md:justify-start">
+                <a href="https://github.com/JosueBurela" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-github"></i></a>
+                <a href="https://www.youtube.com/channel/UCksS5xz4T3KmiIAzgYaCWzA/" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.linkedin.com/in/josué-jaziel-delgado-burela-b09684291" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-linkedin"></i></a>
+            </div>
+        </div>
+        <div class="w-full md:w-1/2 flex justify-center" data-aos="fade-left" data-aos-duration="1000">
+            <div class="relative w-64 h-64 md:w-80 md:h-80 group">
+                <div class="absolute inset-0 bg-sky-400 rounded-full blur-3xl opacity-20 dark:opacity-10 group-hover:opacity-30 transition-opacity"></div>
+                <img src="./src/foto-josue.png" alt="Foto de perfil de Josué Burela" class="relative z-10 rounded-full w-full h-full object-cover border-4 border-white dark:border-stone-800 shadow-2xl transition-transform duration-300 group-hover:scale-105">
+            </div>
+        </div>
+    </section>
+
+    <section class="max-w-6xl mx-auto px-5 py-10" data-aos="fade-up" data-aos-duration="1000">
+        <p class="text-center text-sm font-bold tracking-widest text-stone-400 dark:text-stone-500 uppercase mb-8">Tecnologías y Herramientas</p>
+        <div class="flex flex-wrap justify-center gap-8 md:gap-14 text-stone-400 dark:text-stone-500">
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-filetype-java text-4xl"></i><span class="text-xs font-bold">Java</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-window-fullscreen text-4xl"></i><span class="text-xs font-bold">C#</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-unity text-4xl"></i><span class="text-xs font-bold">Unity 3D</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-filetype-py text-4xl"></i><span class="text-xs font-bold">Python</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-database text-4xl"></i><span class="text-xs font-bold">SQL</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-robot text-4xl"></i><span class="text-xs font-bold">IA / AI Agents</span></div>
+            <div class="flex flex-col items-center gap-2 hover:text-sky-600 dark:hover:text-sky-400 transition-colors cursor-default"><i class="bi bi-filetype-css text-4xl"></i><span class="text-xs font-bold">Tailwind v4</span></div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="max-w-6xl mx-auto px-5 py-20">
+        <h2 class="text-3xl md:text-4xl font-black text-center text-stone-900 dark:text-white mb-12" data-aos="fade-up">
+            Mis Proyectos y <span class="text-sky-600">Experiencia</span>
+        </h2>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <div data-aos="fade-up" data-aos-delay="100" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform"><i class="bi bi-controller"></i></div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">Asphyxia - Survival Horror</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Proyecto 3D en Unity con mecánicas de cordura e inmersión psicológica.</p>
+                <button data-target="modal-asphyxia" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform"><i class="bi bi-bank"></i></div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">Gestiv - Simulador Bancario</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Gestor financiero que simula operaciones bancarias, tarjetas de crédito y cálculo de pagos moratorios.</p>
+                <button data-target="modal-gestiv" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="300" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform font-serif font-black">&Sigma;</div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">Red Social ITSAV (Sigma)</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Plataforma social exclusiva para conectar a los estudiantes del instituto.</p>
+                <button data-target="modal-itsav" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="100" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform"><i class="bi bi-phone-landscape"></i></div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">Juegos Móviles 2D y 3D</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Videojuegos para plataformas móviles aplicando POO en Java.</p>
+                <button data-target="modal-juegos" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="200" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform"><i class="bi bi-file-earmark-text"></i></div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">SAT Arboledas App</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Diseño de interfaces (UI/UX) y documentación técnica para aplicación gubernamental.</p>
+                <button data-target="modal-sat" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+
+            <div data-aos="fade-up" data-aos-delay="300" class="bg-white dark:bg-stone-900 rounded-2xl shadow-sm border border-stone-100 dark:border-stone-800 p-6 flex flex-col h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 group">
+                <div class="bg-sky-100 dark:bg-sky-900/30 w-12 h-12 rounded-lg flex items-center justify-center text-sky-600 dark:text-sky-400 text-2xl mb-4 group-hover:scale-110 transition-transform"><i class="bi bi-shop"></i></div>
+                <h3 class="text-xl font-bold text-stone-900 dark:text-white mb-2">Soporte Técnico Negocio</h3>
+                <p class="text-stone-600 dark:text-stone-400 mb-4 text-sm md:text-base flex-grow">Administración e implementación técnica de terminales inteligentes para negocio familiar.</p>
+                <button data-target="modal-soporte" class="btn-abrir-modal mt-auto text-sky-600 dark:text-sky-400 font-bold text-left hover:text-sky-800 dark:hover:text-sky-300 transition-colors flex items-center gap-2">Ver detalles <i class="bi bi-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="max-w-4xl mx-auto px-5 py-20" data-aos="fade-up">
+        <div class="bg-white dark:bg-stone-900 rounded-3xl shadow-xl p-8 md:p-12 border border-stone-100 dark:border-stone-800 transition-colors duration-500">
+            <h2 class="text-3xl md:text-4xl font-black text-center text-stone-900 dark:text-white mb-4">
+                Ponte en <span class="text-sky-600">Contacto</span>
+            </h2>
+            <p class="text-center text-stone-600 dark:text-stone-400 mb-10">¿Tienes algún proyecto o propuesta laboral? ¡Mándame un mensaje!</p>
+            
+            <form action="https://formspree.io/f/xdajgqgg" method="POST" class="flex flex-col gap-6">
+                <div class="flex flex-col md:flex-row gap-6">
+                    <div class="w-full">
+                        <label class="block text-sm font-bold text-stone-700 dark:text-stone-300 mb-2" for="nombre">Nombre</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required class="w-full bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 dark:text-white rounded-lg p-3 outline-none focus:ring-2 focus:ring-sky-500 transition-all">
+                    </div>
+                    <div class="w-full">
+                        <label class="block text-sm font-bold text-stone-700 dark:text-stone-300 mb-2" for="correo">Correo electrónico</label>
+                        <input type="email" id="correo" name="_replyto" placeholder="ejemplo@correo.com" required class="w-full bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 dark:text-white rounded-lg p-3 outline-none focus:ring-2 focus:ring-sky-500 transition-all">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-bold text-stone-700 dark:text-stone-300 mb-2" for="mensaje">Mensaje</label>
+                    <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..." required class="w-full bg-stone-50 dark:bg-stone-950 border border-stone-200 dark:border-stone-800 dark:text-white rounded-lg p-3 outline-none focus:ring-2 focus:ring-sky-500 transition-all resize-none"></textarea>
+                </div>
+                <button type="submit" class="mt-4 px-8 py-3.5 bg-sky-600 text-white font-bold rounded-lg hover:bg-sky-700 transition-all shadow-lg shadow-sky-600/30 text-center hover:scale-[1.02]">
+                    Enviar Mensaje <i class="bi bi-send ml-2"></i>
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-white dark:bg-stone-950 border-t border-stone-200 dark:border-stone-800 mt-10 transition-colors duration-500">
+        <div class="max-w-6xl mx-auto px-5 py-10 flex flex-col items-center">
+            <a href="#" class="font-black text-2xl tracking-widest text-sky-600 mb-4">BURELA</a>
+            <div class="flex gap-6 text-xl text-stone-500 dark:text-stone-400">
+                <a href="https://github.com/JosueBurela" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-github"></i></a>
+                <a href="https://www.youtube.com/channel/UCksS5xz4T3KmiIAzgYaCWzA/" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-youtube"></i></a>
+                <a href="https://www.linkedin.com/in/josué-jaziel-delgado-burela-b09684291" target="_blank" class="hover:text-sky-600 dark:hover:text-sky-400 transition-colors hover:scale-110 inline-block"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="text-stone-500 dark:text-stone-500 text-sm text-center mt-6">
+                &copy; 2026 Josué Burela. Todos los derechos reservados.<br>
+                Desarrollado con mucha enjundia y Tailwind CSS.
+            </p>
+        </div>
+    </footer>
+
+    <div id="modal-asphyxia" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2">Asphyxia - Survival Horror</h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Crear una experiencia inmersiva de terror psicológico explorando cómo afecta la cordura al jugador dentro de un entorno hostil.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Unity 3D, C#, IA para enemigos.</p>
+                <p><strong>Conocimientos aplicados:</strong> Lógica de programación de videojuegos, manejo de físicas en 3D, optimización de recursos y diseño de niveles.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-gestiv" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2">Gestiv - Simulador Bancario</h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Entender a fondo la lógica financiera del mundo real, simulando el comportamiento de un banco para la gestión de cuentas y créditos.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Programación backend, Bases de Datos, algoritmos matemáticos.</p>
+                <p><strong>Conocimientos aplicados:</strong> Estructuras de datos complejas, cálculo de tasas de interés, lógica de pagos moratorios y validación estricta de transacciones.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-itsav" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2 flex items-center gap-3">
+                <span class="text-sky-600">&Sigma;</span> Red Social ITSAV
+            </h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Desarrollado en 4to semestre para crear un espacio digital exclusivo donde los estudiantes del instituto pudieran interactuar y compartir información académica.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Desarrollo Full-Stack web, manejo de sesiones, bases de datos relacionales.</p>
+                <p><strong>Conocimientos aplicados:</strong> Arquitectura cliente-servidor, seguridad básica de usuarios, diseño de interfaces de usuario interactivas.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-juegos" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2">Juegos Móviles 2D y 3D</h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Prácticas del semestre pasado enfocadas en dominar la programación orientada a objetos llevada a entornos gráficos y dispositivos móviles.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Java, Entornos de desarrollo móvil.</p>
+                <p><strong>Conocimientos aplicados:</strong> Game Loops, renderizado en pantallas pequeñas, optimización de memoria (VRAM) y controles táctiles.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-sat" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2">SAT Arboledas App</h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Modernizar y agilizar el acceso a los servicios y trámites gubernamentales mediante una app intuitiva para los ciudadanos.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Herramientas de maquetado UI/UX, software de documentación técnica.</p>
+                <p><strong>Conocimientos aplicados:</strong> Experiencia de usuario (UX), diseño de interfaces (UI), levantamiento de requerimientos y estructuración de software.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-soporte" class="modal-overlay hidden fixed inset-0 bg-stone-900/80 dark:bg-black/90 z-[100] items-center justify-center p-4 backdrop-blur-sm">
+        <div class="bg-white dark:bg-stone-900 rounded-2xl max-w-2xl w-full p-8 relative shadow-2xl overflow-y-auto max-h-[90vh]">
+            <button class="btn-cerrar-modal absolute top-5 right-5 text-3xl text-stone-400 hover:text-red-500 transition-colors"><i class="bi bi-x-circle-fill"></i></button>
+            <h3 class="text-3xl font-black text-stone-900 dark:text-white mb-4 border-b dark:border-stone-800 pb-2">Gestión y Soporte IT</h3>
+            <div class="space-y-4 text-stone-700 dark:text-stone-300">
+                <p><strong>Motivo del proyecto:</strong> Apoyar el crecimiento tecnológico del negocio familiar de comida implementando soluciones de pago digitales.</p>
+                <p><strong>Tecnologías utilizadas:</strong> Hardware POS (Mercado Pago Point Smart 2), redes inalámbricas.</p>
+                <p><strong>Conocimientos aplicados:</strong> Resolución de problemas en campo, configuración de redes, atención al cliente y administración de transacciones electrónicas.</p>
+                <div class="bg-sky-50 dark:bg-sky-900/30 text-sky-700 dark:text-sky-300 p-4 rounded-lg font-bold flex gap-3 items-center mt-6">
+                    <i class="bi bi-rocket-takeoff text-2xl"></i>
+                    <p>¡Este proyecto sigue en constante actualización y se le está metiendo mucha enjundia!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializar animaciones de scroll
+        AOS.init({
+            once: true, // La animación solo se ejecuta la primera vez que bajas
+            offset: 100 // Empieza la animación un poquito antes de ver el elemento
+        });
+
+        // --- Control del Modo Oscuro ---
+        const btnDark = document.getElementById('btn-dark');
+        const iconoDark = document.getElementById('icono-dark');
+
+        if (document.documentElement.classList.contains('dark')) {
+            iconoDark.classList.replace('bi-sun-fill', 'bi-moon-fill');
+            iconoDark.classList.replace('text-yellow-400', 'text-stone-300');
+        }
+
+        btnDark.addEventListener('click', () => {
+            document.documentElement.classList.toggle('dark');
+            
+            if (document.documentElement.classList.contains('dark')) {
+                localStorage.setItem('theme', 'dark');
+                iconoDark.classList.replace('bi-sun-fill', 'bi-moon-fill');
+                iconoDark.classList.replace('text-yellow-400', 'text-stone-300');
+            } else {
+                localStorage.setItem('theme', 'light');
+                iconoDark.classList.replace('bi-moon-fill', 'bi-sun-fill');
+                iconoDark.classList.replace('text-stone-300', 'text-yellow-400');
+            }
+        });
+
+        // --- Control del Menú Móvil ---
+        const btnMenu = document.getElementById('btn-menu');
+        const menuMovil = document.getElementById('menu-movil');
+        const iconoMenu = document.getElementById('icono-menu');
+
+        btnMenu.addEventListener('click', () => {
+            menuMovil.classList.toggle('hidden');
+            menuMovil.classList.toggle('flex');
+            if (menuMovil.classList.contains('hidden')) {
+                iconoMenu.classList.remove('bi-x-lg');
+                iconoMenu.classList.add('bi-list');
+            } else {
+                iconoMenu.classList.remove('bi-list');
+                iconoMenu.classList.add('bi-x-lg');
+            }
+        });
+
+        // --- Control de Ventanas Modales ---
+        const botonesAbrirModal = document.querySelectorAll('.btn-abrir-modal');
+        const botonesCerrarModal = document.querySelectorAll('.btn-cerrar-modal');
+        const overlaysModales = document.querySelectorAll('.modal-overlay');
+
+        botonesAbrirModal.forEach(boton => {
+            boton.addEventListener('click', () => {
+                const idModal = boton.getAttribute('data-target');
+                const modal = document.getElementById(idModal);
+                modal.classList.remove('hidden');
+                modal.classList.add('flex');
+                document.body.style.overflow = 'hidden';
+            });
+        });
+
+        botonesCerrarModal.forEach(boton => {
+            boton.addEventListener('click', () => {
+                const modal = boton.closest('.modal-overlay');
+                modal.classList.add('hidden');
+                modal.classList.remove('flex');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        overlaysModales.forEach(overlay => {
+            overlay.addEventListener('click', (evento) => {
+                if (evento.target === overlay) {
+                    overlay.classList.add('hidden');
+                    overlay.classList.remove('flex');
+                    document.body.style.overflow = 'auto';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
